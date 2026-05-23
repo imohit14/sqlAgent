@@ -19,7 +19,7 @@ LLM_PROVIDER = os.getenv("LLM_PROVIDER", "azure")
 
 
 def get_llm(temperature=0):
-    provider = LLM_PROVIDER.lower()
+    provider = os.getenv("LLM_PROVIDER", "").strip().lower()
 
     # =========================
     # Azure OpenAI
